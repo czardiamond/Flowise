@@ -1,3 +1,17 @@
+# Flowise — Diamond's Adapted Fork
+
+> **This is my fork of Flowise**, the visual builder for AI agents and chatbots — forked, adapted and tested in public by **Diamond Anyanwu** ([@czardiamond](https://github.com/czardiamond)), an operations & AI automation builder based in Lagos, Nigeria.
+>
+> Original project created by **the FlowiseAI team**, with contributions from hundreds of community members. All credit for the software itself belongs to them — my work here is adapting, testing and showing it in real business use.
+>
+> **Licence:** Flowise's core is open source under the **Apache License 2.0** (see `LICENSE.md`, untouched in this fork). Only the optional enterprise directory (`packages/server/src/enterprise` — SSO and enterprise identity features) sits under a separate commercial licence; everything used in my demos is the free Apache-2.0 core.
+>
+> **What I offer around it:** AI chatbot and agent setup for businesses, done-for-you first chatflows, and AI workflow audits. You pay for my time and expertise — never for the software itself.
+>
+> 📖 **New here?** Start with my plain-English **[SETUP_NOTES.md](SETUP_NOTES.md)** — how to run this on your own machine, step by step.
+
+---
+
 <!-- markdownlint-disable MD030 -->
 
 <p align="center">
